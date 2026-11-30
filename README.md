@@ -19,6 +19,14 @@ Note that Infineon has a "Local Content Storage utility" that can download packa
 
 For the list of packages you need, see [Installing ModusToolbox™ software without the Setup program](https://community.infineon.com/t5/Knowledge-Base-Articles/Installing-ModusToolbox-software-without-the-Setup-program/ta-p/945668). Download the *.deb files, and put them in the `downloads` dir.
 
+This is the exact set I used to work with the E84 processor. Builder just adds everything in downloads to the container, so you should be able to pick any version, or add tools. Their AI package is a good add-in.
+
+ - ModusToolboxProgtools_2.0.0.2521.deb
+ - modustoolboxpackmultisense_1.7.0.887_Linux_x64.deb
+ - modustoolbox_3.9.0.18765_Linux_x64.deb
+ - mtbgccpackage_14.2.1.265_Linux_x64.deb
+ - modustoolboxedgeprotectsecuritysuite_2.4.0.977_Linux_x64.deb
+
 ## Building the container
 
  - Install Docker into your system. If using Microsoft WSL, install Docker directly into that container, do not use Docker Desktop for Windows (which creates its own private WSL image.)
