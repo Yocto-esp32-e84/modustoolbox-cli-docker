@@ -1,6 +1,8 @@
 # modustoolbox-cli-docker
 My Docker container builder for Infineon's ModusToolbox suite.
 
+AI:R - written by human with advice from Claude.
+
 Infineon hosts a ton of tools to help build software for their microcontrollers. They offer a single GUI installer for normal use cases, but I wanted just the CLI tools, and I wanted it wrapped up in a container for management. This project builds said container.
 
 Modus packages must be downloaded by you, and placed in a `downloads` folder. This project will build the container, add dependencies, and install all the downloaded packages.
